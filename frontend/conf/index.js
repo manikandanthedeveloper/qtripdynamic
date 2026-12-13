@@ -1,4 +1,4 @@
 
-const config = { backendEndpoint: "http://3.108.222.11:8082" };
+const config = { backendEndpoint: "https://qtripdynamic-xgvx.onrender.com" };
 
 export default config;
